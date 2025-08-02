@@ -1,0 +1,23 @@
+import 'package:grow/src/screens/welcome_screen.dart';
+import 'package:flutter/material.dart';
+import 'config/app_themes.dart';
+
+/// The Widget that configures your application.
+class growApp extends StatelessWidget {
+  const growApp({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    return MaterialApp(
+      // restorationScopeId: 'app',
+      // localizationsDelegates: context.localizationDelegates,
+      // supportedLocales: context.supportedLocales,
+      // locale: context.locale,
+      // onGenerateTitle: (_) => LocaleKeys.app_title.tr(),
+      themeMode: ThemeMode.light,
+      theme: AppThemes.lightTheme,
+      darkTheme: AppThemes.darkTheme,
+      home: const WelcomeScreen(),
+    );
+  }
+}
